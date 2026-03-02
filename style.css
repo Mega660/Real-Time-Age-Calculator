@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff6b6b, #5f27cd);
+    color: #fff;
+}
+
+.container {
+    background: rgba(0,0,0,0.6);
+    padding: 40px 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 30px;
+}
+
+input[type="datetime-local"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+.age-display {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.age-display div {
+    background: rgba(255,255,255,0.1);
+    padding: 15px 20px;
+    border-radius: 12px;
+    min-width: 90px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.age-display div span {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #ffd700;
+}
